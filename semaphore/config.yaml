@@ -4,7 +4,6 @@ version: dev
 slug: semaphore
 description: Semaphore add-on by Community Home Assistant Add-ons
 url: https://github.com/pedrol3001/addon-semaphore
-codenotary: contact@pedrol.me
 init: false
 arch:
   - aarch64
